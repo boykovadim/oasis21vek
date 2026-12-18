@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 579" role="img">
+<title>Области параметров воздуха на диаграмме</title>
+<g fill="none" stroke="#8199b1" stroke-width="1">
+<path d="M36 554V10M36 105l277-32M36 146l213-25M36 169l230-27M36 226l241-29M36 418l119-17M45 557Q66 243 160 19M62 531Q116 203 357 21M93 410Q169 214 402 115M226 115l125 106"/>
+</g>
+<path fill="#c9e6ff" fill-opacity=".68" stroke="#077acf" stroke-width="4" stroke-linejoin="round" d="M58 415L132 94 253 80Q298 75 325 96T325 151Q316 160 292 173Q160 254 94 409Z"/>
+<path stroke="#077acf" stroke-width="2" fill="none" d="M115 136l121-14 56 51M108 159l149-16M96 220l153-20"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#183553">
+<text x="3" y="111">35°C</text><text x="3" y="148">28°C</text><text x="3" y="176">25°C</text><text x="3" y="228">15°C</text><text x="1" y="418">-15°C</text>
+<text x="150" y="16">10%</text><text x="367" y="24">45%</text><text x="392" y="109">95%</text><text x="353" y="224">55 кДж/кг</text>
+<text x="235" y="112">1</text><text x="177" y="149">2</text><text x="177" y="189">3</text><text x="116" y="285">4</text>
+</g></svg>

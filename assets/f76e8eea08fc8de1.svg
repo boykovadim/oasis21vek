@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 349" role="img">
+<title>Движение воздуха на рабочем месте</title>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="#1784cc"/></marker></defs>
+<rect x="10" y="13" width="153" height="314" rx="15" fill="#e3f2ff" stroke="#799ab4"/>
+<path d="M160 44v90m0 80v51" stroke="#87a3ba" fill="none"/>
+<g fill="#f9fcff" stroke="#355872"><circle cx="148" cy="29" r="16"/><circle cx="148" cy="311" r="16"/>
+<path d="M110 132q10-23 47-20t48 60q-3 54-51 54-35 0-44-23l11-12q18 18 48 10 16-20 0-61-24-14-50 6Z"/><circle cx="191" cy="172" r="23" fill="#264960"/><path d="M26 156l13-11v50l-13-10H10v-29Z"/>
+</g>
+<g fill="none" stroke="#1784cc" stroke-width="1.8" marker-end="url(#arrow)">
+<path d="M47 156l22-8M45 172h27M47 185l22 9M123 40L93 61M84 69Q70 84 68 96M65 111q-1 14 22 18M174 42q15 3 32 18M190 70l22 25M213 43l21 24M240 91l15 28M228 110q8 18 12 36M174 296l31-17M191 273l20-23M214 300l21-26M241 246l13-25M225 229l15-34M86 213q-22 3-22 19M68 244l16 26M93 280l31 21"/>
+</g><path d="M26 149Q49 34 135 16M26 191Q46 303 135 324" fill="none" stroke="#7297b5" stroke-dasharray="5 5"/>
+</svg>

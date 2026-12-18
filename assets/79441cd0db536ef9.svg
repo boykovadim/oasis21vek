@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 546" role="img">
+<title>Два разреза локальной системы воздухораспределения</title>
+<defs><pattern id="floor" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 6L6-1M3 9l6-6" stroke="#91a9bf" stroke-width="1"/></pattern></defs>
+<g fill="url(#floor)" stroke="#748ca3">
+<path d="M20 96H255v6H20zM9 199H269v6H9zM9 236H269v8H9z"/>
+<path d="M129 364H241v6H129zM17 468H275v6H17zM17 503H258v8H17zM111 368h5v101h-5z"/>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#327bb7" stroke-width="15" d="M40 105v110q0 12 12 12h173q10 0 10-12V105M138 20v183M18 483h92q13 0 13-13V303q0-19 20-19l12 4M18 493h189q14 0 14-14V370"/>
+<path stroke="#d9efff" stroke-width="11" d="M40 105v110q0 12 12 12h173q10 0 10-12V105M138 20v183M18 483h92q13 0 13-13V303q0-19 20-19l12 4M18 493h189q14 0 14-14V370"/>
+<path stroke="#4e789c" stroke-width="1" stroke-dasharray="5 4" d="M40 105v110q0 12 12 12h173q10 0 10-12V105M138 20v183M18 483h92q13 0 13-13V303q0-19 20-19l12 4M18 493h189q14 0 14-14V370"/>
+</g>
+<g fill="none" stroke="#284966">
+<circle cx="138" cy="19" r="9"/><circle cx="39" cy="193" r="8"/><circle cx="188" cy="227" r="8"/><circle cx="174" cy="493" r="7"/>
+<path d="M138 18h33m-5 0v78M256 98h34m-10 0v102M25 139h50m52 0h48m50 0h51M249 470h25m-1 1v36"/>
+</g><g fill="#173954" font-family="Arial,sans-serif" font-size="11">
+<text x="49" y="134">Ø150</text><text x="152" y="134">Ø100</text><text x="248" y="134">Ø150</text>
+<text transform="translate(161 66) rotate(-90)">600</text><text transform="translate(276 175) rotate(-90)">800</text>
+<text transform="translate(270 500) rotate(-90)">250</text><text transform="translate(270 467) rotate(-90)">20</text><text x="154" y="292" transform="rotate(22 154 292)">45°</text>
+</g></svg>
